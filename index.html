@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shoe Sltz · After Midnight</title>
+<meta name="claude:search" content="Creative deck website for a nighttime limo photo shoot with a shoe and wardrobe stylist, three models and a hair and makeup team. Dark black and rust editorial layout with a photo collage moodboard, team cards, cast sizes, hair and makeup reference boards, the limo location and a tentative schedule. Also called a shoot treatment or moodboard deck.">
+<link rel="icon" href="assets/k-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: chad lawson creative deck, lowercase, raw, first person
+   IDEA: a late night editorial spread shot in the back of a limo, after the ball drop
+   PICTURE: a dense flash-lit collage with the mood words sitting on top of it
+   COLOUR and TYPE: black dominant, rust corner glow, bone text. archivo black italic wide + jetbrains mono (the GLAZE deck system)
+   LAYOUT: one long scroll, numbered sections, collage first screen after the hero */
+:root{--black:#0b0b0b;--ink:#141312;--line:#2a2725;--text:#f2efea;--body:#d9d5ce;--muted:#9a9690;--rust:#b3381f;--rust-d:#8f2a16;--glow:#e06a52;--display:"Archivo","Arial Black",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace;--gut:clamp(16px,3.2vw,44px);color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--black);color:var(--body);font-family:var(--mono);font-size:14px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--glow);outline-offset:3px}
+.wrap{width:100%;max-width:1440px;margin:0 auto;padding:0 var(--gut)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;background:url(assets/grain.svg);opacity:.09;mix-blend-mode:overlay}
+.kick{font-size:11px;color:var(--glow);text-transform:lowercase;letter-spacing:.02em;margin:0 0 10px}
+.h-mega,.h-sec,.tname{font-family:var(--display);font-style:italic;font-weight:900;font-stretch:125%;color:var(--text);text-transform:lowercase;text-wrap:balance;margin:0}
+.h-mega{font-size:clamp(56px,12.5vw,196px);line-height:.86;letter-spacing:-.035em}
+.h-sec{font-size:clamp(44px,8vw,128px);line-height:.9;letter-spacing:-.03em}
+.tname{font-size:clamp(24px,2.6vw,36px);line-height:.95;letter-spacing:-.02em}
+.lede{max-width:62ch;font-size:15px;color:var(--muted);margin:0 0 32px}
+.lede b{color:var(--text)}
+.sec{position:relative;padding:clamp(64px,9vw,140px) 0 0;background:radial-gradient(80vw 55vh at 0% 0%,rgba(179,56,31,.2) 0%,rgba(143,42,22,.08) 45%,transparent 78%),radial-gradient(75vw 50vh at 100% 100%,rgba(179,56,31,.15) 0%,rgba(143,42,22,.06) 45%,transparent 78%)}
+.sec-head{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;border-bottom:1px solid var(--line);padding-bottom:26px;margin-bottom:clamp(28px,4vw,48px)}
+.count{font-family:var(--display);font-style:italic;font-weight:900;font-stretch:125%;font-size:clamp(56px,9vw,140px);line-height:.8;color:transparent;-webkit-text-stroke:1.5px var(--glow)}
+.refnote{font-size:11px;color:var(--muted);margin:14px 0 0;display:flex;gap:8px;align-items:baseline}
+.refnote::before{content:"ref";flex:none;border:1px solid var(--line);border-radius:99px;padding:0 7px;font-size:9px;color:var(--glow)}
+.banner{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;background:var(--ink);border:1px solid var(--line);border-left:3px solid var(--glow);border-radius:4px;padding:22px 24px;margin-top:32px}
+.banner b{font-family:var(--display);font-style:italic;font-weight:900;font-stretch:125%;color:var(--text);font-size:22px;line-height:1;text-transform:lowercase}
+.banner p{margin:0 0 10px;max-width:72ch}.banner p:last-child{margin:0}
+[data-zoom]{cursor:zoom-in}
+@media (max-width:760px){body{font-size:13px}.sec-head{grid-template-columns:1fr}.count{display:none}.h-sec{font-size:46px}.banner{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:80;background:rgba(11,11,11,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:24px;height:60px}
+.nav .logo{width:30px;height:30px;flex:none}
+.nav .word{font-family:var(--display);font-style:italic;font-weight:900;font-stretch:125%;color:var(--text);font-size:18px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.nav .links{display:flex;gap:18px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nav .links::-webkit-scrollbar{display:none}
+.nav .links a{text-decoration:none;color:var(--body);font-size:12px;white-space:nowrap;padding:10px 0}
+.nav .links a:hover{color:var(--text)}
+@media (max-width:760px){.nav .word{display:none}.nav .wrap{gap:14px}.nav .links{margin-left:0;flex:1;gap:14px}}
+</style>
+<nav class="nav" aria-label="sections"><div class="wrap">
+  <img class="logo" src="assets/k-logo.png" alt="chad lawson photography">
+  <a class="word" href="#top">shoe sltz · after midnight</a>
+  <div class="links"><a href="#brief">brief</a><a href="#team">team + talent</a><a href="#schedule">shoot day</a><a href="#aesthetic">aesthetic</a><a href="#hair">hair</a><a href="#makeup">makeup</a><a href="#limo">the limo</a></div>
+</div></nav>
+
+<style>
+.hero{position:relative;overflow:hidden;background:radial-gradient(90% 70% at 0% 0%,rgba(179,56,31,.38) 0%,rgba(143,42,22,.14) 38%,transparent 68%),radial-gradient(60% 60% at 100% 100%,rgba(179,56,31,.18) 0%,rgba(143,42,22,.06) 45%,transparent 72%),#0b0b0b}
+.hero .wrap{position:relative;padding-top:clamp(40px,7vw,96px);padding-bottom:clamp(32px,5vw,64px)}
+.hero .sub{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:28px;color:var(--text);font-size:13px}
+.hero .sub b{font-weight:700}
+.htop{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,64px);align-items:end}
+.htxt .h-mega{font-size:clamp(52px,7.4vw,130px)}
+.why{margin:26px 0 0;max-width:46ch;color:var(--muted);font-size:14px}
+.main{margin:0;position:relative;background:#000;padding:clamp(8px,1.2vw,16px);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.main img{width:100%;max-height:78vh;object-fit:cover;object-position:50% 30%}
+.pill{position:absolute;left:clamp(16px,2vw,28px);top:clamp(16px,2vw,28px);background:var(--black);color:var(--text);font-size:10px;padding:3px 10px;border-radius:99px;text-transform:lowercase;letter-spacing:.03em}
+.hero .film{margin-top:12px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;background:#000;padding:clamp(8px,1.2vw,16px);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.hero .film figure{margin:0;position:relative}
+.hero .film img{width:100%;height:clamp(180px,22vw,340px);object-fit:cover}
+.hero .credit{display:flex;justify-content:space-between;gap:16px;margin-top:14px;color:var(--text);font-size:11px;opacity:.8}
+.ticker{background:var(--rust);color:var(--black);overflow:hidden;border-block:1px solid var(--black)}
+.ticker .run{display:flex;width:max-content;animation:tick 60s linear infinite}
+.ticker span{font-size:12px;font-weight:700;text-transform:lowercase;padding:9px 0;white-space:nowrap}
+.ticker i{font-style:normal;padding:9px 22px;font-size:8px;line-height:2.6}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media (max-width:760px){.htop{grid-template-columns:1fr}.main img{max-height:none}.hero .film{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.hero .film img{height:150px}.pill{left:14px;top:14px}.hero .credit{flex-direction:column}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+  <div class="htop">
+    <div class="htxt">
+      <p class="kick">chad lawson photography · creative deck · stills</p>
+      <h1 class="h-mega">after<br>midnight.</h1>
+      <div class="sub">
+        <span><b>shoe sltz</b> · limo editorial</span>
+        <span><b>sun 12.13.26</b> · 6 to 8p</span>
+        <span><b>atlanta, ga</b> · 142 mangum st sw</span>
+        <span><b>drops</b> · right after the new year</span>
+      </div>
+      <p class="why">this is the one the whole shoot came from. oiled legs, heels kicked up, a car seat and city lights behind her. everything else in this deck builds off this frame.</p>
+    </div>
+    <figure class="main"><img src="img/a-b2-01.jpg" alt="the main reference, legs up in strappy heels in a car under neon lights" data-zoom><span class="pill">the main reference</span></figure>
+  </div>
+  <div class="film">
+    <figure><img src="img/limo-interior.jpg" alt="the limo interior lit blue and purple with star lights" style="object-position:50% 45%" data-zoom><span class="pill">our limo</span></figure>
+    <figure><img src="img/a-b1-yellow-maybach.jpg" alt="reference, model kneeling on yellow leather back seats" data-zoom></figure>
+    <figure><img src="img/a-b2-05.jpg" alt="reference, three girls laughing in the back of a limo" style="object-position:40% 50%" data-zoom></figure>
+  </div>
+  <div class="credit"><span>the main reference, our limo + two more from the board</span><span>every reference is direction only. real cast, real limo, our own spin on the day.</span></div>
+</div></header>
+
+<div class="ticker" aria-hidden="true"><div class="run"><span>after midnight</span><i>●</i><span>shoe sltz</span><i>●</i><span>sun 12.13</span><i>●</i><span>3 girls</span><i>●</i><span>1 limo</span><i>●</i><span>heels up</span><i>●</i><span>flash on</span><i>●</i><span>drops january 2027</span><i>●</i><span>after midnight</span><i>●</i><span>shoe sltz</span><i>●</i><span>sun 12.13</span><i>●</i><span>3 girls</span><i>●</i><span>1 limo</span><i>●</i><span>heels up</span><i>●</i><span>flash on</span><i>●</i><span>drops january 2027</span><i>●</i></div></div>
+
+<main>
+<style>
+.brief{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(28px,5vw,80px)}
+.brief p{margin:0 0 16px;max-width:60ch}
+.brief .tag{font-family:var(--display);font-style:italic;font-weight:800;font-stretch:112%;font-size:clamp(22px,2.4vw,32px);line-height:1.1;color:var(--text);margin-bottom:22px;text-transform:lowercase}
+.stats{list-style:none;margin:0;padding:0}
+.stat{display:flex;justify-content:space-between;align-items:end;gap:16px;padding:14px 0 12px;border-bottom:1px solid var(--line)}
+.sl{color:var(--text);display:flex;flex-direction:column}
+.sl small{color:var(--muted);font-size:11px}
+.sv{font-family:var(--display);font-style:italic;font-weight:900;font-stretch:125%;font-size:clamp(26px,3vw,40px);color:var(--text);line-height:1;white-space:nowrap}
+@media (max-width:760px){.brief{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="brief"><div class="wrap">
+  <div class="sec-head"><div><p class="kick">01 · project brief</p><h2 class="h-sec">the brief.</h2></div><div class="count" aria-hidden="true">01</div></div>
+  <div class="brief">
+    <div>
+      <p class="tag">new year, new standard. we're starting 2027 loud.</p>
+      <p>this one is a real collab. shoe sltz on wardrobe and shoes, justyn lamar and a second stylist on hair, demario ward and the artist he's bringing in on makeup, me behind the camera. carly, gyani and kayla, all in one stretch limo for one night.</p>
+      <p>the shoes are the hero. legs up, heels in the air, bodies thrown across the seats... early 2000s dior ad energy with direct flash and that after party feeling. the limo already has the lights, so we use what's there.</p>
+      <p>these drop right after the new year. the goal is to start 2027 strong with a set everybody on this team can post and be proud of.</p>
+    </div>
+    <ul class="stats">
+      <li class="stat"><span class="sl">the cast<small>carly, gyani, kayla</small></span><span class="sv">3</span></li>
+      <li class="stat"><span class="sl">creatives<small>photo, wardrobe, 2 hair, 2 makeup</small></span><span class="sv">6</span></li>
+      <li class="stat"><span class="sl">location<small>white stretch escalade, lit inside</small></span><span class="sv">1 limo</span></li>
+      <li class="stat"><span class="sl">shoot window<small>girls in the limo, tentative</small></span><span class="sv">6 to 8p</span></li>
+      <li class="stat"><span class="sl">the drop<small>right after the new year</small></span><span class="sv">jan '27</span></li>
+    </ul>
+  </div>
+  <div class="banner"><b>this is direction, not a rulebook.</b><div>
+    <p>everybody on this team is an artist. the refs in this deck set the mood... they are not a checklist and nobody is copying anybody's shot.</p>
+    <p>bring your own spin. if there's a look you've been wanting to try, a shape, a color, a technique you haven't had the room for, this is the shoot to try it. that's what makes it ours.</p>
+  </div></div>
+</div></section>
+
+<style>
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tcard{background:var(--ink);border:1px solid var(--line);border-left:3px solid var(--rust);border-radius:4px;overflow:hidden;display:grid;grid-template-columns:120px 1fr}
+.tphoto{aspect-ratio:1;overflow:hidden}
+.tphoto img{width:100%;height:100%;object-fit:cover}
+.tbody{padding:16px 18px;display:flex;flex-direction:column;justify-content:center;gap:2px}
+.tbody .kick{margin:0 0 6px}
+.handle{font-size:12px;color:var(--muted);text-decoration:none;margin-top:6px}
+.handle:hover{color:var(--glow)}
+.tcard.tba{background:transparent;border:1px dashed #3a3633}
+.tcard.tba .tphoto{display:grid;place-items:center;border-right:1px dashed #3a3633;font-family:var(--display);font-style:italic;font-weight:900;font-stretch:125%;font-size:28px;color:var(--glow)}
+@media (max-width:1100px){.team{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.team{grid-template-columns:1fr}.tcard{grid-template-columns:96px 1fr}.tname{font-size:22px}}
+</style>
+<section class="sec" id="team"><div class="wrap">
+  <div class="sec-head"><div><p class="kick">02 · crew + talent</p><h2 class="h-sec">the team.</h2></div><div class="count" aria-hidden="true">09</div></div>
+  <p class="kick">the crew</p>
+  <div class="team">
+    <article class="tcard"><div class="tphoto"><img src="img/team-chad.jpg" alt="chad lawson" style="object-position:50% 20%"></div><div class="tbody"><p class="kick">photographer</p><h4 class="tname">chad lawson</h4><a class="handle" href="https://www.instagram.com/chadlawsonphotos/">@chadlawsonphotos</a></div></article>
+    <article class="tcard"><div class="tphoto"><img src="img/team-shoeslutz.jpg" alt="shoe sltz logo"></div><div class="tbody"><p class="kick">wardrobe stylist</p><h4 class="tname">shoe sltz</h4><a class="handle" href="https://www.instagram.com/shoesltz/">sophia · @shoesltz</a></div></article>
+    <article class="tcard"><div class="tphoto"><img src="img/team-justyn.jpg" alt="justyn lamar"></div><div class="tbody"><p class="kick">hair stylist</p><h4 class="tname">justyn lamar</h4><a class="handle" href="https://www.instagram.com/justyn_lamar/">@justyn_lamar</a></div></article>
+    <article class="tcard tba"><div class="tphoto">tba</div><div class="tbody"><p class="kick">hair stylist</p><h4 class="tname">coming soon</h4><span class="handle">tbd</span></div></article>
+    <article class="tcard"><div class="tphoto"><img src="img/team-demario.jpg" alt="demario ward"></div><div class="tbody"><p class="kick">makeup artist</p><h4 class="tname">demario ward</h4><a class="handle" href="https://www.instagram.com/marquiswardbeauty/">@marquiswardbeauty</a></div></article>
+    <article class="tcard tba"><div class="tphoto">tba</div><div class="tbody"><p class="kick">makeup artist</p><h4 class="tname">coming soon</h4><span class="handle">brought in by @marquiswardbeauty</span></div></article>
+  </div>
+  <div class="subhead"><p class="kick">the talent · models + sizes for styling and wardrobe</p><h3 class="tname">the girls.</h3><p class="lede" style="margin:10px 0 0">sophia, this is your pull list. carly: anything with stretch, size down to xs.</p></div>
+  <div class="cast">
+    <article class="ccard"><div class="cimg"><img src="img/cast-carly.jpg" alt="carly" data-zoom></div><h4 class="tname">carly</h4>
+      <ul class="sizes"><li><span>tops</span><b>s</b></li><li><span>bottoms</span><b>s</b></li><li><span>stretch</span><b>xs</b></li><li><span>dress</span><b>2</b></li><li><span>jeans</span><b>2/3, 33" inseam</b></li><li><span>shoe</span><b>9</b></li></ul></article>
+    <article class="ccard"><div class="cimg"><img src="img/cast-gyani.jpg" alt="gyani" data-zoom></div><h4 class="tname">gyani</h4>
+      <ul class="sizes"><li><span>height</span><b>5'7.5"</b></li><li><span>top</span><b>xs / s</b></li><li><span>dress</span><b>xs / 4</b></li><li><span>pants</span><b>3 / 27</b></li><li><span>waist</span><b>24"</b></li><li><span>shoe</span><b>9.5</b></li></ul></article>
+    <article class="ccard"><div class="cimg"><img src="img/cast-kayla.jpg" alt="kayla" style="object-position:50% 20%" data-zoom></div><h4 class="tname">kayla</h4>
+      <ul class="sizes"><li><span>height</span><b>5'5"</b></li><li><span>size</span><b>xs / s</b></li><li><span>waist</span><b>25"</b></li><li><span>hips</span><b>36"</b></li><li><span>shoe</span><b>7.5</b></li><li><span>hair</span><b>brown / blonde / ginger</b></li><li><span>eyes</span><b>brown</b></li></ul></article>
+  </div>
+</div>
+</div></section>
+
+<section class="sec" id="schedule"><div class="wrap">
+  <div class="sec-head"><div><p class="kick">03 · sun 12.13 · all times tentative</p><h2 class="h-sec">shoot day plans.</h2></div><div class="count" aria-hidden="true">03</div></div>
+  <ul class="run">
+    <li><span class="t">~2p</span><span class="w">glam starts</span><span class="d">hair and makeup on all three girls. sophia sets up the shoe and wardrobe pulls.</span></li>
+    <li><span class="t">6p</span><span class="w">girls in the limo</span><span class="d">we start shooting. shoes first, then the group frames and the single heroes.</span></li>
+    <li><span class="t">8p</span><span class="w">wrap</span><span class="d">last frames, quick look at the back of the camera, done.</span></li>
+  </ul>
+  <p class="refnote">schedule is a guide... not a hard rule. if we're in a moment, we stay in it. exact times confirmed in the group chat.</p>
+</div></section>
+
+<style>
+.blk{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.col{display:grid;grid-auto-rows:minmax(0,1fr);gap:8px;height:clamp(300px,31vw,450px)}
+.blk figure{margin:0;overflow:hidden;border-radius:3px;background:#000}
+.blk img{width:100%;height:100%;object-fit:cover;filter:saturate(1.05) contrast(1.04)}
+.band{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:clamp(12px,2vw,28px);padding:clamp(12px,1.6vw,20px) 0}
+.band::before,.band::after{content:"";height:1px;background:var(--line)}
+.band div{text-align:center}
+.band h3{font-family:var(--display);font-style:italic;font-weight:900;font-stretch:125%;color:var(--text);text-transform:lowercase;font-size:clamp(28px,3.6vw,52px);line-height:1;letter-spacing:-.03em;margin:0}
+.band p{margin:8px 0 0;color:var(--muted);font-size:12px;max-width:52ch}
+.rules{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);margin-top:36px}
+.rules div{padding:18px 18px 18px 0;border-right:1px solid var(--line)}
+.rules div+div{padding-left:18px}
+.rules div:last-child{border-right:0}
+.rules b{display:block;font-family:var(--display);font-style:italic;font-weight:900;font-stretch:125%;font-size:20px;color:var(--text);text-transform:lowercase;line-height:1;margin-bottom:8px}
+@media (max-width:1100px){.rules{grid-template-columns:1fr 1fr}.rules div:nth-child(2){border-right:0}.rules div:nth-child(3){padding-left:0}}
+@media (max-width:760px){.blk{grid-template-columns:1fr 1fr;gap:6px}.col{height:260px;gap:6px}.col:last-child{grid-column:1/-1;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);grid-auto-rows:auto}.band{grid-template-columns:1fr}.band::before,.band::after{display:none}.rules{grid-template-columns:1fr}.rules div{border-right:0;border-bottom:1px solid var(--line);padding-left:0!important}}
+</style>
+<section class="sec" id="aesthetic"><div class="wrap">
+  <div class="sec-head" style="border-bottom:0;padding-bottom:0;margin-bottom:18px"><div><p class="kick" style="margin:0">04 · aesthetic · 16 refs</p></div></div>
+    <div class="blk">
+    <div class="col"><figure><img src="img/a-b2-01.jpg" alt="reference, legs up in strappy heels under neon" style="object-position:50% 25%" data-zoom></figure></div>
+    <div class="col"><figure><img src="img/a-b1-backseat-duo.jpg" alt="reference, two girls in a car back seat" style="object-position:50% 20%" data-zoom></figure><figure><img src="img/a-b2-04.jpg" alt="reference, fur and an ostrich bag up close" style="object-position:50% 30%" data-zoom></figure></div>
+    <div class="col"><figure><img src="img/a-b1-heels-blur.jpg" alt="reference, blurred heels in motion" data-zoom></figure></div>
+    <div class="col"><figure><img src="img/a-b1-fur-window.jpg" alt="reference, fur through a car window" data-zoom></figure><figure><img src="img/a-b1-yellow-maybach.jpg" alt="reference, yellow leather seats" style="object-position:50% 60%" data-zoom></figure></div>
+    <div class="col"><figure><img src="img/a-b2-08.jpg" alt="reference, leg up in heels across stone steps" data-zoom></figure><figure><img src="img/a-b1-red-heels-seat.jpg" alt="reference, red heels on a car seat" data-zoom></figure></div>
+  </div>
+  <div class="band"><div><h3>the aesthetic</h3><p>leather seats, city lights, glossy skin and sharp heels under hard flash. the new year party never ended.</p></div></div>
+  <div class="blk">
+    <div class="col"><figure><img src="img/a-b2-05.jpg" alt="reference, three girls laughing in a limo" data-zoom></figure><figure><img src="img/a-b2-03.jpg" alt="reference, legs stretched across a car seat" style="object-position:50% 60%" data-zoom></figure></div>
+    <div class="col"><figure><img src="img/a-b2-07.jpg" alt="reference, satin body and pointed heels" data-zoom></figure></div>
+    <div class="col"><figure><img src="img/a-b1-latex-window.jpg" alt="reference, latex through a back window" data-zoom></figure><figure><img src="img/a-b2-02.jpg" alt="reference, red heels and a black bag on steps" style="object-position:50% 70%" data-zoom></figure></div>
+    <div class="col"><figure><img src="img/a-b2-09.jpg" alt="reference, thigh high wrap boots" data-zoom></figure></div>
+    <div class="col"><figure><img src="img/a-b2-06.jpg" alt="reference, legs up over a velvet armchair" data-zoom></figure><figure><img src="img/a-b1-window-triple.jpg" alt="reference, hair flying in a car window" style="object-position:50% 5%" data-zoom></figure></div>
+  </div>
+  <p class="refnote">board pulls for mood. we're borrowing the feeling, not copying anybody's shot.</p>
+  <div class="rules">
+    <div><b>shoes first</b>every frame shows the heels. legs up, feet forward, toes pointed at the lens.</div>
+    <div><b>flash on</b>hard direct flash mixed with the limo's own colored lights.</div>
+    <div><b>glossy skin</b>oiled legs, wet looking highlights, nothing matte.</div>
+    <div><b>make it yours</b>these are starting points. every artist brings their own spin.</div>
+  </div>
+</div></section>
+
+<style>
+.subhead{margin:clamp(40px,5vw,64px) 0 22px;padding-top:24px;border-top:1px solid var(--line)}
+.cast{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ccard .cimg{aspect-ratio:4/5;overflow:hidden;border-radius:3px;margin-bottom:14px}
+.ccard .cimg img{width:100%;height:100%;object-fit:cover}
+.sizes{list-style:none;margin:14px 0 0;padding:0;font-size:12px}
+.sizes li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--line)}
+.sizes span{color:var(--muted);text-transform:lowercase}
+.sizes b{color:var(--text);font-weight:500;text-align:right}
+@media (max-width:760px){.cast{grid-template-columns:1fr 1fr}.cast .ccard:last-child{grid-column:1/-1}}
+@media (max-width:480px){.cast{grid-template-columns:1fr}}
+</style>
+
+
+<style>
+.board{columns:5 170px;column-gap:10px}
+.board figure{margin:0 0 10px;break-inside:avoid;overflow:hidden;border-radius:3px}
+.board img{width:100%}
+.dept{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(20px,4vw,60px);margin-bottom:clamp(24px,3vw,36px)}
+.dept p{margin:0;max-width:60ch}
+.dept .tag{font-family:var(--display);font-style:italic;font-weight:800;font-stretch:112%;font-size:clamp(20px,2.2vw,28px);line-height:1.1;color:var(--text);text-transform:lowercase}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chip{border:1px solid var(--line);border-radius:99px;padding:2px 10px;font-size:11px;color:var(--body);white-space:nowrap}
+@media (max-width:760px){.dept{grid-template-columns:1fr}.board{columns:2}}
+</style>
+<section class="sec" id="hair"><div class="wrap">
+  <div class="sec-head"><div><p class="kick">05 · hair · justyn lamar + tba</p><h2 class="h-sec">hair.</h2></div><div class="count" aria-hidden="true">09</div></div>
+  <div class="dept">
+    <p class="tag">sleek, done and a little dramatic. three girls, three different shapes.</p>
+    <div><p>flipped bobs, swoops and finger waves, sharp pixies, long crimped waves, big natural volume, one blonde in the mix. glossy and polished so it holds up under hard flash. justyn and the second stylist take it from here and decide who wears what.</p>
+    <div class="chips"><span class="chip">flipped bob</span><span class="chip">swoop + curl</span><span class="chip">pixie</span><span class="chip">long waves</span><span class="chip">big natural</span><span class="chip">honey blonde</span></div></div>
+  </div>
+  <div class="board">
+    <figure><img src="img/h01.jpg" alt="hair reference 1" loading="lazy" data-zoom></figure><figure><img src="img/h02.jpg" alt="hair reference 2" loading="lazy" data-zoom></figure><figure><img src="img/h03.jpg" alt="hair reference 3" loading="lazy" data-zoom></figure><figure><img src="img/h04.jpg" alt="hair reference 4" loading="lazy" data-zoom></figure><figure><img src="img/h05.jpg" alt="hair reference 5" loading="lazy" data-zoom></figure><figure><img src="img/h06.jpg" alt="hair reference 6" loading="lazy" data-zoom></figure><figure><img src="img/h07.jpg" alt="hair reference 7" loading="lazy" data-zoom></figure><figure><img src="img/h08.jpg" alt="hair reference 8" loading="lazy" data-zoom></figure><figure><img src="img/h09.jpg" alt="hair reference 9" loading="lazy" data-zoom></figure>
+  </div>
+  <p class="refnote">direction only. the stylists have full room to bring their own ideas.</p>
+</div></section>
+
+<section class="sec" id="makeup"><div class="wrap">
+  <div class="sec-head"><div><p class="kick">06 · makeup · demario ward + tba</p><h2 class="h-sec">makeup.</h2></div><div class="count" aria-hidden="true">11</div></div>
+  <div class="dept">
+    <p class="tag">frosty, flushed and glossy. made to catch the flash.</p>
+    <div><p>icy blue and white lids, sharp liner, rhinestones around the eyes, flushed cheeks, glossy brown and pink lips. skin that glows without looking greasy. demario and the artist he brings in take it from here. if there's something you've been wanting to try, try it here.</p>
+    <div class="chips"><span class="chip">icy blue lid</span><span class="chip">white liner</span><span class="chip">rhinestones</span><span class="chip">flushed cheek</span><span class="chip">glossy lip</span><span class="chip">glow skin</span></div></div>
+  </div>
+  <div class="board">
+    <figure><img src="img/m01.jpg" alt="makeup reference 1" loading="lazy" data-zoom></figure><figure><img src="img/m02.jpg" alt="makeup reference 2" loading="lazy" data-zoom></figure><figure><img src="img/m03.jpg" alt="makeup reference 3" loading="lazy" data-zoom></figure><figure><img src="img/m04.jpg" alt="makeup reference 4" loading="lazy" data-zoom></figure><figure><img src="img/m05.jpg" alt="makeup reference 5" loading="lazy" data-zoom></figure><figure><img src="img/m06.jpg" alt="makeup reference 6" loading="lazy" data-zoom></figure><figure><img src="img/m07.jpg" alt="makeup reference 7" loading="lazy" data-zoom></figure><figure><img src="img/m08.jpg" alt="makeup reference 8" loading="lazy" data-zoom></figure><figure><img src="img/m09.jpg" alt="makeup reference 9" loading="lazy" data-zoom></figure><figure><img src="img/m10.jpg" alt="makeup reference 10" loading="lazy" data-zoom></figure><figure><img src="img/m11.jpg" alt="makeup reference 11" loading="lazy" data-zoom></figure>
+  </div>
+  <p class="refnote">direction only. the artists have full room to bring their own ideas.</p>
+</div></section>
+
+<style>
+.loc{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(24px,4vw,60px);align-items:start}
+.loc .pics{display:grid;grid-template-columns:1.1fr 1fr;gap:10px}
+.loc .pics img{width:100%;height:100%;object-fit:cover;border-radius:3px}
+.loc .pics .tall{grid-row:span 2}
+.addr{font-family:var(--display);font-style:italic;font-weight:900;font-stretch:125%;color:var(--text);font-size:clamp(26px,2.8vw,40px);line-height:.95;text-transform:lowercase;margin:0 0 18px}
+.kv{display:grid;grid-template-columns:110px 1fr;gap:8px 16px;font-size:12px;margin:22px 0}
+.kv span:nth-child(odd){color:var(--muted)}
+.kv span:nth-child(even){color:var(--text)}
+.btn{display:inline-flex;gap:10px;align-items:center;padding:12px 18px;border-radius:99px;background:var(--rust);color:var(--text);text-decoration:none;font-size:12px;font-weight:700}
+.btn:hover{background:var(--glow);color:var(--black)}
+@media (max-width:760px){.loc{grid-template-columns:1fr}.kv{grid-template-columns:90px 1fr}}
+</style>
+<section class="sec" id="limo"><div class="wrap">
+  <div class="sec-head"><div><p class="kick">07 · location</p><h2 class="h-sec">the limo.</h2></div><div class="count" aria-hidden="true">01</div></div>
+  <div class="loc">
+    <div>
+      <p class="addr">142 mangum st sw<br>atlanta, ga</p>
+      <p style="margin:0;max-width:52ch">white stretch escalade. the inside already does a lot: blue and purple led, star lights across the ceiling, white leather wraparound seats and a lit bar. we shoot inside, flash on, and use the colored light as the second light.</p>
+      <div class="kv"><span>date</span><span>sun 12.13.26</span><span>glam</span><span>around 2p · tentative</span><span>girls</span><span>6 to 8p in the limo · tentative</span><span>vehicle</span><span>white stretch escalade</span></div>
+      <a class="btn" href="https://maps.google.com/?q=142+Mangum+St+SW,+Atlanta,+GA">open in maps →</a>
+    </div>
+    <div class="pics">
+      <img class="tall" src="img/limo-interior.jpg" alt="limo interior" data-zoom>
+      <img src="img/limo-street.jpg" alt="limo parked on the street at night" data-zoom>
+      <img src="img/limo-side.jpg" alt="limo side profile" data-zoom>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.run{list-style:none;margin:0;padding:0}
+.run li{display:grid;grid-template-columns:110px 1fr 1.3fr;gap:20px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
+.run .t{font-family:var(--display);font-style:italic;font-weight:900;font-stretch:125%;font-size:26px;color:var(--glow);line-height:1;white-space:nowrap}
+.run .w{font-family:var(--display);font-weight:800;font-stretch:112%;font-size:17px;color:var(--text);text-transform:lowercase}
+.run .d{color:var(--muted);font-size:12px}
+@media (max-width:760px){.run li{grid-template-columns:80px 1fr;gap:4px 14px}.run .d{grid-column:2}.run .t{font-size:20px}}
+</style>
+
+</main>
+
+<style>
+.foot{margin-top:clamp(80px,10vw,160px);border-top:1px solid var(--line)}
+.foot .big{font-family:var(--display);font-style:italic;font-weight:900;font-stretch:125%;color:var(--text);font-size:clamp(56px,13vw,210px);line-height:.82;letter-spacing:-.035em;padding:0 var(--gut);max-width:1440px;margin:clamp(40px,6vw,80px) auto 0;text-transform:lowercase}
+.foot .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:26px;padding-bottom:40px;font-size:11px;color:var(--muted)}
+.foot img{width:28px}
+.lb{position:fixed;inset:0;z-index:120;background:rgba(5,5,5,.94);display:none;place-items:center;padding:24px;cursor:zoom-out}
+.lb.on{display:grid}
+.lb img{max-height:92vh;max-width:96vw;width:auto;object-fit:contain}
+</style>
+<footer class="foot">
+  <p class="big">after midnight.</p>
+  <div class="wrap"><span>shoe sltz × chad lawson photography · creative deck · references are direction, not exact</span><img src="assets/k-logo.png" alt="chad lawson photography"></div>
+</footer>
+<div class="lb" id="lb" role="dialog" aria-label="image preview"><img alt=""></div>
+
+<style>
+@media print{@page{size:letter landscape;margin:0}html,body{background:#0b0b0b;-webkit-print-color-adjust:exact;print-color-adjust:exact}body::after,.nav,.ticker,.btn,.lb{display:none!important}
+.sec{break-before:page;padding-top:24px}.sec-head{padding-bottom:10px;margin-bottom:16px}.h-sec{font-size:80px}.count{font-size:80px}.hero .wrap{padding-top:34px;padding-bottom:0}.h-mega{font-size:128px}.hero .sub{margin-top:18px}.hero .film{margin-top:22px;padding:12px}
+.col{height:300px}.hero .film img{height:210px}.main img{max-height:560px}.rules div{font-size:12px;line-height:1.45}.rules b{font-size:17px;margin-bottom:4px}.rules{margin-top:12px}.rules div{padding-top:10px;padding-bottom:0}.refnote{margin-top:8px}
+.ccard .cimg{aspect-ratio:1/1;margin-bottom:8px}.subhead{break-before:page;margin-top:0;border-top:0;padding-top:24px}.sizes li{padding:4px 0}.lede{margin-bottom:18px}
+#hair .board{columns:9}#makeup .board{columns:8}.board figure{margin-bottom:8px}.dept{margin-bottom:18px}
+figure,.ccard,.tcard,.stat,.run li,.banner,.rules{break-inside:avoid}.foot{break-before:avoid;margin-top:24px}.foot .big{font-size:110px;margin-top:16px}.foot .wrap{padding-top:14px;padding-bottom:16px}}
+</style>
+<script>
+{
+  const lb=document.getElementById('lb'), im=lb.querySelector('img');
+  document.addEventListener('click',e=>{
+    const t=e.target.closest('[data-zoom]');
+    if(t){im.src=t.currentSrc||t.src;im.alt=t.alt;lb.classList.add('on');return}
+    if(e.target.closest('#lb'))lb.classList.remove('on');
+  });
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+}
+</script>
+</body>
+</html>
