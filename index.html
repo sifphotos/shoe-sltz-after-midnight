@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shoe Sltz · After Midnight</title>
-<meta name="claude:search" content="Creative deck website for a nighttime limo photo shoot with a shoe and wardrobe stylist, three models and a hair and makeup team. Dark black and rust editorial layout with a photo collage moodboard, team cards, cast sizes, hair and makeup reference boards, the limo location and a tentative schedule. Also called a shoot treatment or moodboard deck.">
+<meta name="claude:search" content="Creative deck website for a nighttime limo photo shoot with a shoe and wardrobe stylist, three models and a hair and makeup team. Dark black and rust editorial layout with a photo collage moodboard, team cards for talent and crew, hair and makeup reference boards, the limo location and a tentative schedule. Also called a shoot treatment or moodboard deck.">
 <link rel="icon" href="assets/k-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -60,7 +60,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;bac
 <nav class="nav" aria-label="sections"><div class="wrap">
   <img class="logo" src="assets/k-logo.png" alt="chad lawson photography">
   <a class="word" href="#top">shoe sltz · after midnight</a>
-  <div class="links"><a href="#brief">brief</a><a href="#team">team + talent</a><a href="#schedule">shoot day</a><a href="#aesthetic">aesthetic</a><a href="#hair">hair</a><a href="#makeup">makeup</a><a href="#limo">the limo</a></div>
+  <div class="links"><a href="#brief">brief</a><a href="#team">team</a><a href="#schedule">shoot day</a><a href="#aesthetic">aesthetic</a><a href="#hair">hair</a><a href="#makeup">makeup</a><a href="#limo">the limo</a></div>
 </div></nav>
 
 <style>
@@ -146,40 +146,33 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;bac
 </div></section>
 
 <style>
-.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.tcard{background:var(--ink);border:1px solid var(--line);border-left:3px solid var(--rust);border-radius:4px;overflow:hidden;display:grid;grid-template-columns:120px 1fr}
-.tphoto{aspect-ratio:1;overflow:hidden}
+.team{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.tcard{background:var(--ink);border:1px solid var(--line);border-left:3px solid var(--rust);border-radius:4px;overflow:hidden;display:flex;flex-direction:column}
+.tphoto{aspect-ratio:4/5;overflow:hidden;position:relative}
 .tphoto img{width:100%;height:100%;object-fit:cover}
-.tbody{padding:16px 18px;display:flex;flex-direction:column;justify-content:center;gap:2px}
+.tbody{padding:16px 16px 18px;display:flex;flex-direction:column;gap:2px;margin-top:auto}
 .tbody .kick{margin:0 0 6px}
-.handle{font-size:12px;color:var(--muted);text-decoration:none;margin-top:6px}
+.handle{font-size:12px;color:var(--muted);text-decoration:none;margin-top:6px;overflow-wrap:anywhere}
 .handle:hover{color:var(--glow)}
 .tcard.tba{background:transparent;border:1px dashed #3a3633}
-.tcard.tba .tphoto{display:grid;place-items:center;border-right:1px dashed #3a3633;font-family:var(--display);font-style:italic;font-weight:900;font-stretch:125%;font-size:28px;color:var(--glow)}
-@media (max-width:1100px){.team{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:760px){.team{grid-template-columns:1fr}.tcard{grid-template-columns:96px 1fr}.tname{font-size:22px}}
+.tbaph{display:grid;place-items:center;border-bottom:1px dashed #3a3633}
+.tbaph span{font-family:var(--display);font-style:italic;font-weight:900;font-stretch:125%;font-size:clamp(32px,3.4vw,52px);color:transparent;-webkit-text-stroke:1.5px var(--glow)}
+@media (max-width:1100px){.team{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:760px){.team{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tname{font-size:22px}.tbody{padding:12px 12px 14px}}
 </style>
 <section class="sec" id="team"><div class="wrap">
-  <div class="sec-head"><div><p class="kick">02 · crew + talent</p><h2 class="h-sec">the team.</h2></div><div class="count" aria-hidden="true">09</div></div>
-  <p class="kick">the crew</p>
+  <div class="sec-head"><div><p class="kick">02 · talent + crew</p><h2 class="h-sec">the team.</h2></div><div class="count" aria-hidden="true">09</div></div>
   <div class="team">
-    <article class="tcard"><div class="tphoto"><img src="img/team-chad.jpg" alt="chad lawson" style="object-position:50% 20%"></div><div class="tbody"><p class="kick">photographer</p><h4 class="tname">chad lawson</h4><a class="handle" href="https://www.instagram.com/chadlawsonphotos/">@chadlawsonphotos</a></div></article>
-    <article class="tcard"><div class="tphoto"><img src="img/team-shoeslutz.jpg" alt="shoe sltz logo"></div><div class="tbody"><p class="kick">wardrobe stylist</p><h4 class="tname">shoe sltz</h4><a class="handle" href="https://www.instagram.com/shoesltz/">sophia · @shoesltz</a></div></article>
-    <article class="tcard"><div class="tphoto"><img src="img/team-justyn.jpg" alt="justyn lamar"></div><div class="tbody"><p class="kick">hair stylist</p><h4 class="tname">justyn lamar</h4><a class="handle" href="https://www.instagram.com/justyn_lamar/">@justyn_lamar</a></div></article>
-    <article class="tcard tba"><div class="tphoto">tba</div><div class="tbody"><p class="kick">hair stylist</p><h4 class="tname">coming soon</h4><span class="handle">tbd</span></div></article>
-    <article class="tcard"><div class="tphoto"><img src="img/team-demario.jpg" alt="demario ward"></div><div class="tbody"><p class="kick">makeup artist</p><h4 class="tname">demario ward</h4><a class="handle" href="https://www.instagram.com/marquiswardbeauty/">@marquiswardbeauty</a></div></article>
-    <article class="tcard tba"><div class="tphoto">tba</div><div class="tbody"><p class="kick">makeup artist</p><h4 class="tname">coming soon</h4><span class="handle">brought in by @marquiswardbeauty</span></div></article>
+      <article class="tcard"><div class="tphoto"><img src="img/team-chad.jpg" alt="chad lawson" style="object-position:50% 20%" loading="lazy" decoding="async" data-zoom></div><div class="tbody"><p class="kick">photographer</p><h4 class="tname">chad lawson</h4><a class="handle" href="https://www.instagram.com/chadlawsonphotos/">@chadlawsonphotos</a></div></article>
+      <article class="tcard"><div class="tphoto"><img src="img/cast-carly.jpg" alt="carly" style="object-position:50% 35%" loading="lazy" decoding="async" data-zoom></div><div class="tbody"><p class="kick">talent · model</p><h4 class="tname">carly</h4></div></article>
+      <article class="tcard"><div class="tphoto"><img src="img/cast-gyani.jpg" alt="gyani" style="object-position:50% 25%" loading="lazy" decoding="async" data-zoom></div><div class="tbody"><p class="kick">talent · model</p><h4 class="tname">gyani</h4></div></article>
+      <article class="tcard"><div class="tphoto"><img src="img/cast-kayla.jpg" alt="kayla" style="object-position:50% 15%" loading="lazy" decoding="async" data-zoom></div><div class="tbody"><p class="kick">talent · model</p><h4 class="tname">kayla</h4></div></article>
+      <article class="tcard"><div class="tphoto"><img src="img/team-shoeslutz.jpg" alt="shoe sltz logo" loading="lazy" decoding="async" data-zoom></div><div class="tbody"><p class="kick">wardrobe stylist</p><h4 class="tname">shoe sltz</h4><a class="handle" href="https://www.instagram.com/shoesltz/">sophia · @shoesltz</a></div></article>
+      <article class="tcard"><div class="tphoto"><img src="img/team-justyn.jpg" alt="justyn lamar" loading="lazy" decoding="async" data-zoom></div><div class="tbody"><p class="kick">hair stylist</p><h4 class="tname">justyn lamar</h4><a class="handle" href="https://www.instagram.com/justyn_lamar/">@justyn_lamar</a></div></article>
+      <article class="tcard tba"><div class="tphoto tbaph"><span>tba</span></div><div class="tbody"><p class="kick">hair stylist</p><h4 class="tname">coming soon</h4><span class="handle">tbd</span></div></article>
+      <article class="tcard"><div class="tphoto"><img src="img/team-demario.jpg" alt="demario ward" loading="lazy" decoding="async" data-zoom></div><div class="tbody"><p class="kick">makeup artist</p><h4 class="tname">demario ward</h4><a class="handle" href="https://www.instagram.com/marquiswardbeauty/">@marquiswardbeauty</a></div></article>
+      <article class="tcard tba"><div class="tphoto tbaph"><span>tba</span></div><div class="tbody"><p class="kick">makeup artist</p><h4 class="tname">coming soon</h4><span class="handle">brought in by @marquiswardbeauty</span></div></article>
   </div>
-  <div class="subhead"><p class="kick">the talent · models + sizes for styling and wardrobe</p><h3 class="tname">the girls.</h3><p class="lede" style="margin:10px 0 0">sophia, this is your pull list. carly: anything with stretch, size down to xs.</p></div>
-  <div class="cast">
-    <article class="ccard"><div class="cimg"><img src="img/cast-carly.jpg" alt="carly" data-zoom></div><h4 class="tname">carly</h4>
-      <ul class="sizes"><li><span>tops</span><b>s</b></li><li><span>bottoms</span><b>s</b></li><li><span>stretch</span><b>xs</b></li><li><span>dress</span><b>2</b></li><li><span>jeans</span><b>2/3, 33" inseam</b></li><li><span>shoe</span><b>9</b></li></ul></article>
-    <article class="ccard"><div class="cimg"><img src="img/cast-gyani.jpg" alt="gyani" data-zoom></div><h4 class="tname">gyani</h4>
-      <ul class="sizes"><li><span>height</span><b>5'7.5"</b></li><li><span>top</span><b>xs / s</b></li><li><span>dress</span><b>xs / 4</b></li><li><span>pants</span><b>3 / 27</b></li><li><span>waist</span><b>24"</b></li><li><span>shoe</span><b>9.5</b></li></ul></article>
-    <article class="ccard"><div class="cimg"><img src="img/cast-kayla.jpg" alt="kayla" style="object-position:50% 20%" data-zoom></div><h4 class="tname">kayla</h4>
-      <ul class="sizes"><li><span>height</span><b>5'5"</b></li><li><span>size</span><b>xs / s</b></li><li><span>waist</span><b>25"</b></li><li><span>hips</span><b>36"</b></li><li><span>shoe</span><b>7.5</b></li><li><span>hair</span><b>brown / blonde / ginger</b></li><li><span>eyes</span><b>brown</b></li></ul></article>
-  </div>
-</div>
 </div></section>
 
 <section class="sec" id="schedule"><div class="wrap">
@@ -236,18 +229,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;bac
   </div>
 </div></section>
 
-<style>
-.subhead{margin:clamp(40px,5vw,64px) 0 22px;padding-top:24px;border-top:1px solid var(--line)}
-.cast{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.ccard .cimg{aspect-ratio:4/5;overflow:hidden;border-radius:3px;margin-bottom:14px}
-.ccard .cimg img{width:100%;height:100%;object-fit:cover}
-.sizes{list-style:none;margin:14px 0 0;padding:0;font-size:12px}
-.sizes li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--line)}
-.sizes span{color:var(--muted);text-transform:lowercase}
-.sizes b{color:var(--text);font-weight:500;text-align:right}
-@media (max-width:760px){.cast{grid-template-columns:1fr 1fr}.cast .ccard:last-child{grid-column:1/-1}}
-@media (max-width:480px){.cast{grid-template-columns:1fr}}
-</style>
+
 
 
 <style>
@@ -347,7 +329,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;bac
 @media print{@page{size:letter landscape;margin:0}html,body{background:#0b0b0b;-webkit-print-color-adjust:exact;print-color-adjust:exact}body::after,.nav,.ticker,.btn,.lb{display:none!important}
 .sec{break-before:page;padding-top:24px}.sec-head{padding-bottom:10px;margin-bottom:16px}.h-sec{font-size:80px}.count{font-size:80px}.hero .wrap{padding-top:34px;padding-bottom:0}.h-mega{font-size:128px}.hero .sub{margin-top:18px}.hero .film{margin-top:22px;padding:12px}
 .col{height:300px}.hero .film img{height:210px}.main img{max-height:560px}.rules div{font-size:12px;line-height:1.45}.rules b{font-size:17px;margin-bottom:4px}.rules{margin-top:12px}.rules div{padding-top:10px;padding-bottom:0}.refnote{margin-top:8px}
-.ccard .cimg{aspect-ratio:1/1;margin-bottom:8px}.subhead{break-before:page;margin-top:0;border-top:0;padding-top:24px}.sizes li{padding:4px 0}.lede{margin-bottom:18px}
+.lede{margin-bottom:18px}
 #hair .board{columns:9}#makeup .board{columns:8}.board figure{margin-bottom:8px}.dept{margin-bottom:18px}
 figure,.ccard,.tcard,.stat,.run li,.banner,.rules{break-inside:avoid}.foot{break-before:avoid;margin-top:24px}.foot .big{font-size:110px;margin-top:16px}.foot .wrap{padding-top:14px;padding-bottom:16px}}
 </style>
